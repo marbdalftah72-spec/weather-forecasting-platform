@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "weather-forecasting-platform"
+version = "1.0.0"
+description = "Dependency-free weather forecasting platform"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{ name = "Ammar — AI Engineer" }]
+requires-python = ">=3.9"
+[project.scripts]
+weather-platform = "weather_platform.cli:main"
+[tool.setuptools.packages.find]
+include = ["weather_platform*"]
